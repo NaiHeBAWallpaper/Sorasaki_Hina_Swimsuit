@@ -1,3 +1,5 @@
+![Sorasaki Hina (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Sorasaki Hina (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
